@@ -1,6 +1,8 @@
 <template>
   <div class="flex h-screen">
-    <StatisticsBoard v-if="showStatsBoard" @close="showStatsBoard = false" />
+    <div v-if="showStatsBoard" class="flex-1">
+      <StatisticsBoard @close="showStatsBoard = false" />
+    </div>
     <template v-else>
       <!-- Left: Document list -->
       <div class="w-64 bg-gray-900 p-4 flex flex-col gap-3 border-r border-gray-800">

@@ -1,5 +1,5 @@
 <template>
-  <div class="h-full bg-gray-950 text-gray-100 overflow-y-auto p-6">
+  <div class="w-full h-full bg-gray-950 text-gray-100 overflow-y-auto p-6">
     <div class="max-w-6xl mx-auto">
       <div class="flex items-center justify-between mb-6">
         <h2 class="text-2xl font-bold text-amber-400">字符统计看板</h2>
